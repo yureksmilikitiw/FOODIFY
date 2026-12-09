@@ -1,0 +1,1 @@
+-- Gunakan file tabel_foodify.sql untuk membuat database Foodify di phpMyAdmin.

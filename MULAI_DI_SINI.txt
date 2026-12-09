@@ -1,0 +1,11 @@
+FOODIFY - CARA MENJALANKAN
+
+1. Nyalakan Apache dan MySQL di XAMPP.
+2. VS Code: buka terminal di folder backend, jalankan: npm install lalu npm start.
+3. Buka terminal kedua di folder mobile, jalankan: flutter pub get lalu flutter run -d chrome.
+4. Foto makanan sudah ada di backend/uploads dan otomatis dipakai oleh katalog.
+5. Jika database foodify lama sudah ada, tidak perlu import ulang dan akun/pesanan lama tetap aman.
+6. Jika benar-benar baru, import database/tabel_foodify.sql lewat phpMyAdmin.
+
+Tes foto: http://localhost:3000/uploads/nasi-goreng.jpg
+Tes backend: http://localhost:3000
